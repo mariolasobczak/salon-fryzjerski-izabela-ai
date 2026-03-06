@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #0f0a08; /* Very dark, warm brown/black */
+  --color-foreground: #faf8f5; /* Off-white with warm tint */
+  
+  --color-primary-500: #d4af37; /* Clean Gold */
+  --color-primary-600: #b5952f;
+  
+  --color-secondary-500: #b87333; /* Copper */
+  --color-secondary-600: #9e632b;
+  
+  --color-surface: #1c1512; /* Slightly lighter background for cards */
+  --color-surface-hover: #2a201c;
+  
+  --color-border: #3b2c26; /* Subtle border color */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
